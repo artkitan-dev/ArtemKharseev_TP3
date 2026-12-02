@@ -109,3 +109,4 @@ class AnimationWindow(QWidget):
             self.read_values(self.rotate_spins),
             self.read_values(self.scale_spins)
         )
+# correction

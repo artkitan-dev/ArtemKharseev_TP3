@@ -27,3 +27,4 @@ def main():
 
 def onMayaDroppedPythonFile(*args):
     main()
+# correction

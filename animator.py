@@ -61,3 +61,4 @@ def generate_random_animation(duration, step, translate, rotate, scale):
                 cmds.setKeyframe(objet, attribute=attribute, time=duration, value=value)
     finally:
         cmds.undoInfo(closeChunk=True)
+# correction
